@@ -10,12 +10,20 @@ Raw data files were never edited; all changes were made to working copies.
 - ## [29.10.2026] - Business Statement
 Defined business task and project scope (Q1 2019 and Q1 2020 data)
 
-## [29.10.2026] - total rows 
-1 - 365070 - Q1 2019 
-1 - 426888 - Q1 2020 data
+## [29.10.2026] – Data Cleaning: Q1 2019
+- Starting row count: 365,069 rides
+- Checked for duplicate ride_id: none found
+- Renamed columns to match 2020 naming; Subscriber → member, Customer → casual
+- Removed bikeid, tripduration, gender, birthyear (not in 2020 data)
+- Reordered station columns to match 2020 layout
+- Added ride_length, day_of_week, month; converted to values
+- Checked: no negative/zero ride_length, no blanks in key columns
+- Final row count: 365,069 rides
 
-## [29.10.2026] – Data Cleaning
-- added ride length and day of the week as a new column 
-- cleaned the data and checked for Blanks
-
-
+## [29.10.2026] – Data Cleaning: Q1 2020
+- Starting row count: 426,887 rides
+- Removed rideable_type, start_lat, start_lng, end_lat, end_lng (not in 2019 data)
+- Removed 3,768 rides where start_station_name = "HQ QR" (company test/maintenance trips)
+- Added ride_length, day_of_week, month; converted to values
+- Removed 3,908 rides under 60 seconds, to match 2019 where such trips are not included
+- Final row count: 419,211 rides
