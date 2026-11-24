@@ -27,3 +27,10 @@ Defined business task and project scope (Q1 2019 and Q1 2020 data)
 - Added ride_length, day_of_week, month; converted to values
 - Removed 3,908 rides under 60 seconds, to match 2019 where such trips are not included
 - Final row count: 419,211 rides
+
+## [29.10.2026 – Merge (Step 7)
+- Exported cleaned Data tabs from Google Sheets as CSV
+- Imported both into Excel; appended Q1 2019 below Q1 2020
+- Recalculated ride_length, day_of_week, month; added year column
+- Combined row count: 784,280 rides (365,069 + 419,211)
+
