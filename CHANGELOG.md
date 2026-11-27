@@ -28,6 +28,10 @@ Defined business task and project scope (Q1 2019 and Q1 2020 data)
 - Removed 3,908 rides under 60 seconds, to match 2019 where such trips are not included
 - Final row count: 419,211 rides
 
+- - Verified merge: combined pivot matches per-year results (counts and averages)
+- Mean and Medians taken from per-year Google Sheets pivots (Excel PivotTables can't calculate medians)
+
+
 ## [29.10.2026 – Merge (Step 7)
 - Exported cleaned Data tabs from Google Sheets as CSV
 - Imported both into Excel; appended Q1 2019 below Q1 2020
