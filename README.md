@@ -72,3 +72,19 @@ The findings will help Lily Moreno, Director of Marketing, and the Cyclistic exe
 ![Median ride length: casual vs member](chart1_ride_length.png)
 
 **Interactive chart:** [Rides by day of the week – Tableau Public](PASTE-YOUR-TABLEAU-LINK-HERE)
+
+## Recommendations
+
+1. **Focus marketing on weekends.** Casual riders take 42–50% of their rides on
+   Saturday and Sunday. Weekend promotions, in-app messages and on-site campaigns
+   at busy weekend stations would reach them when they are actually riding.
+
+2. **Show casual riders the value of membership for longer rides.** A typical
+   casual ride lasts about 23 minutes, nearly three times longer than a member
+   ride. Messaging that compares what a casual rider pays per ride with the cost
+   of a membership could make the savings concrete.
+
+3. **Launch the campaign in early spring.** Casual riding grows sharply as the
+   weather warms (casual riders made up 17.6% of rides in March 2020). Starting
+   the campaign in March or April reaches casual riders before the summer peak.
+
