@@ -69,7 +69,6 @@ The findings will help Lily Moreno, Director of Marketing, and the Cyclistic exe
 
 ## Visualizations
 
-![Median ride length: casual vs member](chart1_ride_length.png)
 <img src="chart1_ride_length.png" alt="Median ride length: casual vs member" width="650">
 
 **Interactive chart:** [Rides by day of the week – Tableau Public](public.tableau.com/app/profile/kenneth.michael.kalu )
