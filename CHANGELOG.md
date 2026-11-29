@@ -38,3 +38,5 @@ Defined business task and project scope (Q1 2019 and Q1 2020 data)
 - Recalculated ride_length, day_of_week, month; added year column
 - Combined row count: 784,280 rides (365,069 + 419,211)
 
+- Created chart: median ride length by rider type and year (Excel)
+
